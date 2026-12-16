@@ -5,7 +5,7 @@ A responsive personal portfolio website for a first-year BCA student at Jain Uni
 
 Built with plain **HTML5, CSS3 and vanilla JavaScript**. There are no frameworks or external libraries.
 
-**Live demo:** _add your GitHub Pages link here_
+**Live demo:** _add your GitHub Pages link here_ and atleast but least i done it without any help
 
 ## Features
 
