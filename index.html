@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammed Faris | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammed Faris, BCA first-year student at Jain University Kochi.">
+  <!-- Optional web font. If offline, the browser uses a system font instead. -->
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav">
+    <a href="#home" class="logo">MF<span>.</span></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="themeBtn" class="icon-btn" aria-label="Switch light or dark mode">◐</button>
+    <button id="burger" class="icon-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="muted">Hello, I am</p>
+        <h1>MUHAMMED FARIS</h1>
+        <p class="role">I am a <span id="typed"></span><span class="cursor">|</span></p>
+        <p class="muted">BCA 1st-Year Student · JAIN UNIVERSITY KOCHI</p>
+        <p class="intro">An enthusiastic BCA student and aspiring full-stack developer, passionate about programming, technology, problem-solving and building creative digital solutions. I am exploring computer science and building practical skills through projects and continuous learning.</p>
+        <div class="btn-row">
+          <a class="btn" href="resume.pdf" download>Download Resume</a>
+          <a class="btn ghost" href="#projects">View My Projects</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <!-- Replace this block with: <img src="images/profile.jpg" alt="Muhammed Faris"> -->
+      <div class="photo" role="img" aria-label="Profile photo placeholder"><span>MF</span><small>Add your photo</small></div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <div class="grid three">
+        <article class="card"><h3>Education</h3><p class="muted">Currently in the first year of BCA at Jain University Kochi. Add your school, stream and what you enjoyed studying.</p></article>
+        <article class="card"><h3>Why BCA?</h3><p class="muted">Write 2–3 lines on what made you choose computer applications, and the moment you first enjoyed writing code.</p></article>
+        <article class="card"><h3>Interests</h3><p class="muted">Programming, web development and problem-solving. Mention languages or topics you want to explore, such as web apps, databases or AI.</p></article>
+        <article class="card"><h3>Learning Goals</h3><p class="muted">Build strong fundamentals in C, Python and Java, learn data structures, and finish a project every semester.</p></article>
+        <article class="card wide"><h3>Career Aspirations</h3><p class="muted">I want to grow into a full-stack developer: learning step by step, building real projects, and contributing to technical communities. Edit this to match your own goals.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section reveal">
+      <div class="head-row"><h2>Technical Skills</h2><button id="editSkills" class="btn ghost small">Edit skills</button></div>
+      <p class="muted">Bars show current confidence, not mastery. In edit mode, remove anything you have not learned yet.</p>
+      <div id="skillList"></div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS (featured) ===== -->
+    <section id="achievements" class="section reveal featured">
+      <h2>Achievements</h2>
+      <p class="muted">Every item below is a <strong>sample placeholder</strong>. Replace each with something you have genuinely done, with proof.</p>
+      <div id="achFilters" class="filters" role="group" aria-label="Filter achievements"></div>
+      <div id="achList" class="grid three"></div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <p class="muted">Beginner-friendly project ideas. Click a card to read more.</p>
+      <div id="projList" class="grid three"></div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section reveal">
+      <h2>Certifications</h2>
+      <p class="muted">Sample placeholders. Replace with your real certificates.</p>
+      <div id="certList" class="grid three"></div>
+    </section>
+
+    <!-- ===== ACTIVITIES + EDUCATION ===== -->
+    <section id="activities" class="section reveal">
+      <h2>Workshops &amp; Activities</h2>
+      <ol id="actTimeline" class="timeline"></ol>
+      <h2 class="space">Education</h2>
+      <ol id="eduTimeline" class="timeline"></ol>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3>Let's connect</h3>
+          <p class="muted">Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p class="muted">LinkedIn: <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a></p>
+          <p class="muted">GitHub: <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></p>
+          <p class="muted">Location: Kochi, Kerala, India</p>
+        </div>
+        <form id="form" class="card" novalidate>
+          <label>Name<input id="fName" type="text" autocomplete="name"><small class="err"></small></label>
+          <label>Email<input id="fEmail" type="email" autocomplete="email"><small class="err"></small></label>
+          <label>Subject<input id="fSubject" type="text"><small class="err"></small></label>
+          <label>Message<textarea id="fMsg" rows="4"></textarea><small class="err"></small></label>
+          <button class="btn" type="submit">Open in email app</button>
+          <p id="formNote" class="muted" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Muhammed Faris · Built with HTML, CSS and JavaScript</footer>
+  <button id="toTop" class="icon-btn" aria-label="Back to top">↑</button>
+
+  <!-- Certificate / proof preview -->
+  <dialog id="modal"><button id="closeModal" class="icon-btn" aria-label="Close preview">✕</button><h3 id="modalTitle"></h3><div id="modalBody"></div></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
